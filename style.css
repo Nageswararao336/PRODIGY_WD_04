@@ -1,0 +1,99 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    color: #151614;
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.profile {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skill {
+    width: 60%;
+    margin: 20px auto;
+}
+
+.bar {
+    height: 10px;
+    background: #ddd;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.html { width: 90%; background: #e34c26; }
+.css { width: 85%; background: #264de4; }
+.js { width: 75%; background: #f0db4f; }
+.python { width: 70%; background: #3776ab; }
+
+/* Projects */
+.project {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    box-shadow: 0 0 10px gray;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+/* Dark Mode */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark nav {
+    background: #222;
+}
+
+.dark .project {
+    background: #1e1e1e;
+}
